@@ -161,3 +161,7 @@ Install wirelessly. Then start adding a device in the Hilo app and keep that scr
 - **Shared risk:** if the board loses power, all its switches go offline together.
 - **Not a real repeater:** it only passes messages for its own virtual switches, so it won't extend your Zigbee range.
 - **Don't add** `ap:` (a fallback hotspot) to the Wi-Fi settings. It can't share the radio with a Zigbee repeater.
+
+## Licence
+
+[MIT](LICENSE)
