@@ -1,0 +1,6 @@
+# Private or generated: never commit these
+secrets.yaml
+.esphome/
+__pycache__/
+*.bin
+.DS_Store
